@@ -1,5 +1,9 @@
 # Paw — Project Status
 
+> **Paused** (reviewed 2026-12-24). This file is the July 2026 history, not a current plan.
+> One entry below is out of date: the portal does have a production deployment, on Vercel,
+> and `main` deploys to it.
+
 Tracks status across all three repos in `/Users/suntel/personal/paw`:
 `paw_sheetDB` (backend), `admin_portal` (this repo), `pet_carrying_app` (mobile).
 Last updated 2026-07-21.
