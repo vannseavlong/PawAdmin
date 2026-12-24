@@ -1,5 +1,10 @@
 # Paw Admin
 
+> **Status: paused** (reviewed 2026-12-24). No new features are planned until the project
+> restarts. The code is kept as is. Pushing to `main` deploys to production on Vercel.
+> The full status and restart conditions are in `docs/PAW_STATUS.md` in the private
+> `backend_paw` repository.
+
 Admin portal for the Paw pet-service booking app — manage orders (bookings), the
 services catalogue (content), and user accounts. Talks to the `paw_sheetDB` API
 in the sibling `../paw_sheetDB` repo; see that repo's `ADMIN_API.md` for the
